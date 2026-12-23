@@ -28,3 +28,5 @@
 learning      ███████░░░  70%
 debugging     ██████████  100%
 knowing what I'm doing   ???%
+
+NOTE: if you find this bio corny, i agree with you tbh
