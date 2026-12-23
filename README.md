@@ -1,14 +1,30 @@
-# yo, I’m drexBaxesse 👋
+<div align="center">
 
-professional script kiddie chud (self-certified).  
-currently building stuff, breaking my own stuff, and pretending the terminal makes me mysterious.
+# drexBaxesse
 
-## things I’m messing with
+### script kiddie chud · professional button-clicker · terminal enthusiast
+
+*Breaking my own stuff since approximately five minutes ago.*
+
+</div>
+
+---
+
+## 🧪 Currently messing with
+
 - 🐍 Python
-- 🧪 experiments that may or may not work
+- 💻 Random side projects
+- 🔧 Turning “this should be easy” into a 3-hour debugging session
 
-## important credentials
+## 🏆 Totally legitimate credentials
+
 - Elliot Larpenson fan club president
-- can read an error message after staring at it for 40 minutes
-- breaks things exclusively in the name of learning
+- Can read an error message after staring at it for 40 minutes
+- Has googled a problem and called it “research”
 
+## 📊 Current status
+
+```text
+learning      ███████░░░  70%
+debugging     ██████████  100%
+knowing what I'm doing   ???%
